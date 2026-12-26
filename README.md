@@ -4,7 +4,7 @@ English · [Français](README.fr.md)
 
 <img src="logo-400.png" width="120" alt="Blenmine">
 
-A modified version of Blender 5.4, free and open source, that draws inside the window of Minecraft. The mod **Blenmine** needs it; the ordinary
+A modified version of Blender 5.4, free and open source, that draws inside the window of Minecraft. The mod **[Blenmine](https://github.com/Raroes4G/Blenmine)** needs it; the ordinary
 Blender does not work there, because it cannot do that.
 
 *It is made by the authors of Blenmine. It is neither published nor approved by the Blender Foundation, Mojang or Microsoft. "Blender" is a
@@ -14,9 +14,9 @@ registered trademark of the Blender Foundation. Blender © Blender Authors, http
 
 For 64-bit Windows, with the jar of Blenmine that comes from CurseForge. The *complete* jar already contains this program: with it, there is nothing to do here.
 
-1. In the **Releases** of this page, download `blenmine-blender-5.4-826d2d1bfbdd-windows-x64.zip` (277 MB).
+1. Download [`blenmine-blender-5.4-826d2d1bfbdd-windows-x64.zip`](https://github.com/Raroes4G/Blenmine-Blender/releases/download/v0.13.0-beta.1/blenmine-blender-5.4-826d2d1bfbdd-windows-x64.zip) (277 MB).
 2. Extract it in `%USERPROFILE%\.blendermine\runtimes`. In the game, **F8** then *Open the folder* opens it.
-3. In the game, press **It is there**. The mod starts it: do not start it yourself.
+3. Come back to the game: it opens Blender by itself (if not, press **F8**, then **It is there**). Do not start the program yourself.
 
 It takes 740 MB. It is not signed, so Windows or an antivirus may warn you; `SHA256SUMS.txt` lets you check the download. A Blender you
 already have is not changed. To remove this one, delete its folder.
